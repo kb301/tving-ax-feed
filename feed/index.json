@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:21:14+09:00",
+ "updated": "2026-12-02T12:28:13+09:00",
  "status": {
   "added": 22,
   "aiReviewed": 0,
@@ -226,9 +226,17 @@
    "cdate": "2026-12-02",
    "name": "자동 수집 2026-12-02",
    "sig": "6ae06080591f"
+  },
+  {
+   "bid": "per20261119_20261202_k219r",
+   "file": "batches/per20261119_20261202_k219r.json",
+   "count": 7,
+   "cdate": "2026-12-02",
+   "name": "기간 수집 2026-11-19~2026-12-02",
+   "sig": "0a463f1e15c5"
   }
  ],
  "reviews": "reviews.json",
- "reviewCount": 1462,
+ "reviewCount": 1463,
  "aspects": "aspects.json"
 }
