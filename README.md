@@ -11,3 +11,7 @@
 | `feed/index.json` | 배치 목록, 마지막 수집 상태 |
 | `feed/batches/<배치ID>.json` | 배치별 수집 글과 라벨 |
 | `feed/reviews.json` | AI·담당자 검수 결과(검수자 이름은 '담당자'로 표시) |
+
+## 앱 바로 보기 (웹 주소)
+
+`index.html` 은 티빙 마케팅 AX 앱(HTML 판)입니다. GitHub Pages를 켜면 **https://kb301.github.io/tving-ax-feed/** 에서 로그인 없이 어느 기기에서나 열 수 있고, 열 때마다 이 저장소의 `feed/` 에서 최신 데이터를 받아 옵니다. 공개 웹문서와 AI 라벨만 들어 있으며 개인정보는 넣지 않습니다.
